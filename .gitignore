@@ -1,0 +1,9 @@
+.env
+.env.*
+*chave*.json
+*service-account*.json
+node_modules/
+*.log
+.firebase/
+.netlify/
+.DS_Store
